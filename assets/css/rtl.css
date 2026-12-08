@@ -1,0 +1,1115 @@
+body {
+  text-align: right;
+}
+
+.form-control {
+  text-align: right;
+}
+
+.mr-20 {
+  margin-left: 20px !important;
+  margin-right: unset;
+}
+
+.ml-20 {
+  margin-right: 20px !important;
+  margin-left: 0;
+}
+
+.ml-30 {
+  margin-right: 30px !important;
+  margin-left: 0;
+}
+
+/*=================================
+Top Header Area
+====================================*/
+.header-left {
+  text-align: right;
+}
+.header-left .header-left-card ul {
+  padding-left: unset;
+  padding-right: 0;
+}
+.header-left .header-left-card ul li {
+  padding-left: unset;
+  padding-right: 25px;
+  margin-right: 0;
+  margin-left: 25px;
+}
+.header-left .header-left-card ul li:last-child {
+  margin-left: 0;
+}
+.header-left .header-left-card ul li i {
+  right: 0;
+  left: auto;
+}
+
+.top-right {
+  float: left;
+}
+.top-right .language-list .language-list-item {
+  padding-left: 30px;
+  padding-right: 10px;
+}
+.top-right .language-list .nice-select {
+  text-align: left !important;
+}
+.top-right .language-list .nice-select::after {
+  left: 10px;
+  right: auto;
+}
+.top-right .language-list .nice-select .option {
+  text-align: right;
+}
+
+/*=================================
+Main Nav Area
+====================================*/
+.main-nav .navbar .navbar-brand {
+  margin: 0 !important;
+}
+.main-nav .navbar .navbar-nav {
+  margin-right: auto;
+  margin-left: 0;
+}
+.main-nav .navbar .navbar-nav .nav-item .dropdown-menu {
+  right: 0;
+  left: auto;
+  text-align: right;
+}
+.main-nav .navbar .navbar-nav .nav-item .dropdown-menu:before {
+  left: 0;
+  right: auto;
+}
+.main-nav .navbar .navbar-nav .nav-item .dropdown-menu li a i {
+  float: left;
+}
+.main-nav .navbar .navbar-nav .nav-item .dropdown-menu .nav-item .dropdown-menu {
+  right: 100%;
+  left: auto;
+}
+
+.nav-bar-side .shoping-nav-btn {
+  margin-left: 30px;
+  margin-right: unset;
+}
+.nav-bar-side .language-nav-list .language-list-item {
+  padding-left: 30px;
+  padding-right: 10px;
+}
+.nav-bar-side .language-nav-list .nice-select {
+  text-align: left !important;
+}
+.nav-bar-side .language-nav-list .nice-select::after {
+  left: 10px;
+  right: auto;
+}
+.nav-bar-side .language-nav-list .nice-select .option {
+  text-align: right;
+}
+.nav-bar-side .shoping-nav-btn-3 {
+  margin-left: 30px;
+  margin-right: unset;
+}
+
+.side-nav-responsive .dot-menu {
+  left: 60px;
+  right: auto;
+}
+.side-nav-responsive .container-max .container {
+  left: 0;
+  right: auto;
+  margin-right: auto;
+  margin-left: unset;
+}
+.side-nav-responsive .side-nav-inner .side-nav {
+  padding: 10px 20px 10px 0;
+}
+.side-nav-responsive .side-nav-inner .side-nav .side-nav-item .language-side-list {
+  margin-right: -7px;
+}
+.side-nav-responsive .side-nav-inner .side-nav .side-nav-item .language-side-list .language-list-item {
+  padding-left: 30px;
+  padding-right: 10px;
+}
+.side-nav-responsive .side-nav-inner .side-nav .side-nav-item .language-side-list .nice-select {
+  text-align: left !important;
+}
+.side-nav-responsive .side-nav-inner .side-nav .side-nav-item .language-side-list .nice-select::after {
+  left: 10px;
+  right: auto;
+}
+.side-nav-responsive .side-nav-inner .side-nav .side-nav-item .language-side-list .nice-select .option {
+  text-align: right;
+}
+.side-nav-responsive .side-nav-inner .side-nav .side-nav-item .shoping-nav-btn {
+  margin-left: 15px;
+  margin-right: unset;
+}
+
+/*=================================
+Main Banner Area
+====================================*/
+.banner-content {
+  margin-left: unset;
+  margin-right: auto;
+}
+.banner-content p {
+  padding-right: 20px;
+  padding-left: unset;
+}
+.banner-content p::before {
+  right: 0;
+  left: auto;
+}
+
+.banner-img .banner-img-shape {
+  left: auto;
+  right: 0;
+}
+.banner-img .play-btn-area {
+  right: 35px;
+  left: auto;
+}
+
+.banner-shape .shape-bg {
+  left: auto;
+  right: 0;
+}
+.banner-shape .shape1 {
+  left: auto;
+  right: 0;
+}
+.banner-shape .shape2 {
+  left: auto;
+  right: 40%;
+}
+.banner-shape .shape3 {
+  left: auto;
+  right: 10%;
+}
+.banner-shape .shape4 {
+  left: auto;
+  right: 40%;
+}
+
+.banner-area-two .shape-circle {
+  right: 0;
+  left: auto;
+}
+
+.inner-banner .inner-title ul li {
+  margin-right: 0;
+  margin-left: 25px;
+}
+.inner-banner .inner-title ul li::before {
+  right: -20px;
+  left: auto;
+}
+.inner-banner .inner-title ul li:last-child {
+  margin-left: 0;
+}
+.inner-banner .inner-title ul li i {
+  left: auto;
+  right: 13px;
+}
+
+/*=================================
+About Area
+====================================*/
+.about-img {
+  margin-right: 30px;
+  margin-left: unset;
+}
+.about-img .about-dots {
+  left: auto;
+  right: -45px;
+}
+
+.about-content ul li {
+  padding-right: 25px;
+  padding-left: 0;
+}
+.about-content ul li::before {
+  right: 0;
+  left: auto;
+}
+
+.about-img-2 {
+  margin-right: 0;
+  margin-left: 0;
+}
+.about-img-2 .about-img-shape {
+  left: auto;
+  right: -40px;
+}
+
+.about-content {
+  margin-right: 20px;
+  margin-left: 0;
+}
+
+.about-img-3 {
+  margin-left: 0;
+  margin-right: 0;
+}
+.about-img-3 .about-img-line {
+  right: auto;
+  left: 0;
+}
+
+.about-content-two {
+  margin-right: 0;
+  margin-left: 25px;
+}
+
+.about-skill-content {
+  margin-left: unset;
+  margin-right: 40px;
+}
+
+/*=================================
+Services Area
+====================================*/
+.services-scroll-area-into {
+  padding-left: 60px;
+  padding-right: 0;
+}
+
+.services-card {
+  padding: 60px 160px 60px 40px;
+}
+.services-card i {
+  left: auto;
+  right: 40px;
+}
+
+.services-content {
+  margin-right: 20px;
+  margin-left: unset;
+}
+.services-content .section-title .services-content-list {
+  padding-right: 50px;
+  padding-left: 0;
+}
+.services-content .section-title .services-content-list i {
+  right: 0;
+  left: auto;
+}
+
+.services-details-title .social-icon {
+  right: auto;
+  left: 30px;
+}
+
+.services-comment .comment-form li {
+  padding-right: 95px;
+  padding-left: 30px;
+}
+.services-comment .comment-form li img {
+  right: 30px;
+  left: auto;
+}
+.services-comment .comment-form li .content h4 {
+  margin-left: 15px;
+  margin-right: unset;
+}
+
+.services-details-img-area .services-details-img {
+  margin-left: 30px;
+  margin-right: 100px;
+}
+.services-details-img-area .services-details-img .sub-img {
+  right: -100px;
+  left: auto;
+}
+.services-details-img-area .services-details-img .services-details-shape .shape1 {
+  right: auto;
+  left: -40px;
+}
+.services-details-img-area .services-details-img .services-details-shape .shape2 {
+  right: -40px;
+  left: auto;
+}
+
+.choose-right-content {
+  margin-left: auto;
+  margin-right: 20px;
+}
+.choose-right-content .choose-right-item {
+  padding-right: 80px;
+  padding-left: 0;
+}
+.choose-right-content .choose-right-item i {
+  right: 0;
+  left: auto;
+}
+
+.offer-tab .tabs li {
+  margin-right: unset;
+  margin-left: 25px;
+}
+.offer-tab .tabs li:last-child {
+  margin-left: 0;
+}
+
+/*=================================
+Testimonial Area
+====================================*/
+.testimonial-slider-item .icon {
+  left: 30px;
+  right: auto;
+}
+.testimonial-slider-item .testimonial-avatar {
+  padding-right: 80px;
+  padding-left: unset;
+}
+.testimonial-slider-item .testimonial-avatar img {
+  right: 0;
+  left: auto;
+}
+
+.testimonial-slider-content {
+  margin-right: 20px;
+  margin-left: unset;
+}
+
+.testimonial-slider-card i {
+  left: 0;
+  right: auto;
+}
+.testimonial-slider-card .testimonial-avatar {
+  padding-right: 80px;
+  padding-left: unset;
+}
+.testimonial-slider-card .testimonial-avatar img {
+  right: 0;
+  left: auto;
+}
+
+.faq-accordion {
+  margin-right: 0;
+}
+.faq-accordion .accordion {
+  padding-left: unset;
+  padding-right: 0;
+}
+
+/*=================================
+What Did Area
+====================================*/
+.what-did-img-area {
+  margin-left: auto;
+  margin-right: unset;
+}
+.what-did-img-area .what-did-img {
+  margin-left: 100px;
+  margin-right: unset;
+}
+.what-did-img-area .what-did-img .sub-img {
+  right: auto;
+  left: -100px;
+}
+.what-did-img-area .what-did-img .what-shape .shape2 {
+  left: -40px;
+  right: auto;
+}
+.what-did-img-area .what-did-img .what-shape .shape1 {
+  left: auto;
+  right: -40px;
+}
+
+.what-did-content {
+  margin-left: unset;
+  margin-right: auto;
+}
+
+.all-skill-bar {
+  margin-left: 30px;
+  margin-right: 0;
+}
+
+.skill-bar .progress-number-mark {
+  transform: translateX(52%);
+}
+
+.what-did-list {
+  padding-right: 80px;
+  padding-left: unset;
+}
+.what-did-list .number {
+  right: 0;
+  left: auto;
+}
+
+.what-did-list2 {
+  padding-right: 80px;
+  padding-left: unset;
+}
+.what-did-list2 .number {
+  right: 0;
+  left: auto;
+}
+
+.what-did-area-two .col-lg-4 .col-lg-12:nth-child(1) .what-did-list {
+  margin-right: 50px;
+  margin-left: unset;
+}
+.what-did-area-two .col-lg-4 .col-lg-12:nth-child(3) .what-did-list {
+  margin-right: 50px;
+  margin-left: unset;
+}
+
+/*=================================
+Blog Area
+====================================*/
+.blog-card .content ul li {
+  margin-left: 25px;
+  margin-right: 0;
+}
+.blog-card .content ul li i {
+  margin-left: 5px;
+  margin-right: 0;
+}
+.blog-card .content ul li:last-child {
+  margin-left: 0;
+}
+.blog-card .content ul li a i {
+  margin-left: 5px;
+  margin-right: 0;
+}
+
+.blog-article .blog-article-title ul li {
+  margin-left: 30px;
+  margin-right: 0;
+}
+.blog-article .blog-article-title ul li:last-child {
+  margin-left: 0;
+}
+.blog-article .blog-article-title ul li i {
+  margin-left: 5px;
+  margin-right: unset;
+}
+.blog-article .blog-article-title ul li a i {
+  margin-left: 5px;
+  margin-right: unset;
+}
+.blog-article .comments-wrap .comment-title .social-icon {
+  left: 30px;
+  right: auto;
+}
+.blog-article .comments-wrap .comment-form li {
+  padding-right: 95px;
+  padding-left: 30px;
+}
+.blog-article .comments-wrap .comment-form li img {
+  right: 30px;
+  left: auto;
+}
+.blog-article .comments-wrap .comment-form li .content h4 {
+  margin-left: 15px;
+  margin-right: unset;
+}
+
+.search-widget .search-form button {
+  left: 0;
+  right: auto;
+}
+
+.side-bar-widget .side-bar-categories ul li::before {
+  right: 0;
+  left: auto;
+}
+.side-bar-widget .side-bar-categories ul li a span {
+  left: 30px;
+  right: auto;
+}
+.side-bar-widget .widget-popular-post .item .thumb {
+  float: right;
+  margin-right: unset;
+  margin-left: 15px;
+}
+.side-bar-widget .widget-popular-post .item .info p i {
+  margin-right: unset;
+  margin-left: 5px;
+}
+.side-bar-widget .widget-popular-post .item .info p.price del {
+  margin-right: 10px;
+  margin-left: 0;
+}
+
+.contact-form .agree-label label {
+  margin-left: 0;
+  margin-right: 25px;
+}
+.contact-form .agree-label label a.forget {
+  right: auto;
+  left: 0;
+}
+.contact-form .agree-label #chb1 {
+  left: auto;
+  right: 0;
+}
+.contact-form .form-group.checkbox-option p {
+  padding-right: 25px;
+  padding-left: 0;
+}
+.contact-form .form-group.checkbox-option #chb2 {
+  left: auto;
+  right: 0;
+}
+
+.contact-address {
+  right: 25%;
+  left: auto;
+}
+.contact-address ul li {
+  padding-left: 0;
+  padding-right: 60px;
+}
+.contact-address ul li i {
+  right: 0;
+  left: auto;
+}
+
+.project-text::before {
+  right: -65px;
+  left: auto;
+}
+
+.project-btn {
+  float: left;
+}
+
+.product-side-bar-widget .price-range-filter-item h4 {
+  margin-right: unset;
+  margin-left: 10px;
+}
+.product-side-bar-widget .price-range-filter-item input {
+  text-align: right;
+}
+
+.product-card .product-card-img .product-card-action {
+  padding-right: 0;
+  padding-left: unset;
+}
+.product-card .content span del {
+  margin-left: unset;
+  margin-right: 15px;
+}
+
+.product-desc .price {
+  padding-right: 140px;
+  padding-left: unset;
+}
+.product-desc .price h2 {
+  right: 0;
+  left: auto;
+}
+.product-desc .product-add-btn .input-counter {
+  margin-left: 20px;
+  margin-right: unset;
+}
+.product-desc .product-add-btn .default-btn-three {
+  margin-left: 20px;
+  margin-right: unset;
+}
+
+.products-details-tab .tabs li {
+  margin-right: unset;
+  margin-left: 25px;
+}
+.products-details-tab .tabs li::before {
+  right: auto;
+  left: -15px;
+}
+.products-details-tab .tabs li:last-child {
+  margin-left: 0;
+}
+
+.products-tabs-reviews .tabs-reviews .tabs-reviews-form li {
+  padding-right: 95px;
+  padding-left: 30px;
+}
+.products-tabs-reviews .tabs-reviews .tabs-reviews-form li img {
+  right: 30px;
+  left: auto;
+}
+.products-tabs-reviews .tabs-reviews .tabs-reviews-form li .content h4 {
+  margin-left: 15px;
+  margin-right: unset;
+}
+
+.cart-wraps-area .cart-table table tbody tr td.product-subtotal .remove {
+  float: left;
+}
+
+.cart-wraps-area .cart-totals ul li span {
+  float: left;
+}
+
+.checkout-method p {
+  margin-right: 0;
+  margin-left: 30px;
+}
+.checkout-method p [type=radio]:checked + label {
+  padding-right: 27px;
+  padding-left: unset;
+}
+.checkout-method p [type=radio]:checked + label::before {
+  right: 0;
+  left: auto;
+}
+.checkout-method p [type=radio]:checked + label::after {
+  right: 3px;
+  left: auto;
+}
+.checkout-method p [type=radio]:not(:checked) + label {
+  padding-right: 27px;
+  padding-left: unset;
+}
+.checkout-method p [type=radio]:not(:checked) + label::before {
+  right: 0;
+  left: auto;
+}
+.checkout-method p [type=radio]:not(:checked) + label::after {
+  right: 3px;
+  left: auto;
+}
+
+.payment-box .content {
+  padding-right: 120px;
+  padding-left: unset;
+}
+.payment-box .content img {
+  right: 0;
+  left: auto;
+}
+.payment-box .content span {
+  left: 0;
+  right: auto;
+}
+.payment-box .total-amount .amount-title span {
+  float: left;
+}
+.payment-box .total-amount .vat-title span {
+  float: left;
+}
+.payment-box .total-amount .total-title span {
+  float: left;
+}
+
+.productsQuickView .modal-content .close {
+  right: auto;
+  left: 0;
+}
+.productsQuickView .product-content .product-add-to-cart .default-btn {
+  margin-right: unset;
+  margin-left: 15px;
+}
+.productsQuickView .product-content .product-add-to-cart .input-counter {
+  margin-right: unset;
+  margin-left: 15px;
+}
+.productsQuickView .product-content .price-status .price {
+  margin-right: unset;
+  margin-left: 30px;
+}
+.productsQuickView .product-content .price-status .price::before {
+  right: auto;
+  left: -15px;
+}
+.productsQuickView .product-content .advantage-list ul li {
+  padding-right: 30px;
+  padding-left: unset;
+}
+.productsQuickView .product-content .advantage-list ul li::before {
+  right: 0;
+  left: auto;
+}
+.productsQuickView .product-content .products-share .social {
+  padding-left: unset;
+  padding-right: 0;
+}
+.productsQuickView .product-content .products-share .social li span {
+  margin-right: unset;
+  margin-left: 5px;
+}
+
+.footer-widget .footer-gallery {
+  padding-left: unset;
+  padding-right: 0;
+}
+
+.coming-soon-area .coming-soon-content .newsletter-form .input-newsletter {
+  text-align: right;
+  padding-right: 20px;
+}
+.coming-soon-area .coming-soon-content .newsletter-form .default-btn {
+  left: 0;
+  right: auto;
+}
+
+.go-top {
+  left: 3%;
+  right: auto;
+}
+
+.switch-box {
+  left: 120px !important;
+  right: auto !important;
+}
+
+.buy-now-btn {
+  left: 20px;
+  right: auto;
+}
+
+/*==========================
+    Responsive CSS
+============================*/
+@media only screen and (max-width: 767px) {
+  .ps-2 {
+    padding-right: 0 !important;
+  }
+  .mr-20 {
+    margin-left: 0 !important;
+  }
+  .ml-20 {
+    margin-right: 0 !important;
+    margin-left: 0;
+  }
+  .ml-30 {
+    margin-right: 0 !important;
+    margin-left: 0;
+  }
+  .header-left {
+    text-align: center;
+  }
+  .top-right {
+    float: none;
+  }
+  .mean-container a {
+    text-align: right;
+  }
+  .mean-container a.meanmenu-reveal {
+    left: 15px !important;
+    right: auto !important;
+  }
+  .mean-container .mean-nav ul li a {
+    float: right;
+    text-align: right;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    left: 15px;
+    right: auto;
+    text-align: left;
+  }
+  .mean-container .mean-expand {
+    width: 90%;
+    text-align: left;
+    left: 15px;
+    right: auto;
+  }
+  .mobile-nav .logo {
+    right: 15px !important;
+    left: auto !important;
+  }
+  .mobile-nav .logo img {
+    max-width: 110px;
+  }
+  .banner-img {
+    padding-right: unset;
+    padding-left: 13px;
+  }
+  .banner-img .play-btn-area {
+    right: 0;
+    left: 0;
+  }
+  .banner-content p {
+    padding-right: 0;
+    padding-left: unset;
+  }
+  .about-img {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .about-img-2 {
+    margin-right: 0;
+    margin-left: 12px;
+  }
+  .about-img-3 {
+    margin-right: 12px;
+    margin-left: 0;
+  }
+  .about-content {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .about-skill-content {
+    margin-left: unset;
+    margin-right: 0;
+  }
+  .services-scroll-area-into {
+    padding-left: 30px;
+    padding-right: 0;
+  }
+  .services-card {
+    padding: 30px 10px;
+    text-align: center;
+  }
+  .services-card i {
+    left: 0;
+    right: 0;
+  }
+  .services-content {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .services-details-title .social-icon {
+    right: auto;
+    left: 0;
+  }
+  .services-details-img-area .services-details-img {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .services-details-img-area .services-details-img .sub-img {
+    right: 0;
+    left: auto;
+  }
+  .choose-right-content .choose-right-item {
+    padding-right: 60px;
+    padding-left: 0;
+  }
+  .choose-img {
+    padding-right: 13px;
+    padding-left: unset;
+  }
+  .what-did-img-area .what-did-img {
+    margin-left: 0;
+  }
+  .what-did-img-area .what-did-img .sub-img {
+    right: auto;
+    left: 0;
+  }
+  .what-did-area-two .col-lg-4 .col-lg-12:nth-child(1) .what-did-list {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .what-did-area-two .col-lg-4 .col-lg-12:nth-child(3) .what-did-list {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .what-did-area-two .col-lg-4 .col-lg-12:nth-child(2) .what-did-list2 {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .blog-article .comments-wrap .comment-title .social-icon {
+    left: 0;
+    right: auto;
+  }
+  .product-desc .product-add-btn .input-counter {
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .payment-box .content {
+    padding-right: 0;
+    padding-left: unset;
+  }
+  .project-btn {
+    float: none;
+  }
+  .project-text::before {
+    display: none;
+  }
+  .offer-tab .tabs li {
+    margin-right: unset;
+    margin-left: 15px;
+  }
+  .testimonial-slider-content {
+    margin-right: 0;
+    margin-left: unset;
+  }
+}
+@media only screen and (min-width: 768px) and (max-width: 991px) {
+  .ps-2 {
+    padding-right: 0 !important;
+  }
+  .mr-20 {
+    margin-left: 0 !important;
+  }
+  .ml-20 {
+    margin-right: 0 !important;
+    margin-left: 0;
+  }
+  .ml-30 {
+    margin-right: 0 !important;
+    margin-left: 0;
+  }
+  .header-left {
+    text-align: center;
+  }
+  .top-right {
+    float: none;
+  }
+  .mean-container a {
+    text-align: right;
+  }
+  .mean-container a.meanmenu-reveal {
+    left: 15px !important;
+    right: auto !important;
+  }
+  .mean-container .mean-nav ul li a {
+    float: right;
+    text-align: right;
+  }
+  .mean-container .mean-nav ul li a.mean-expand {
+    left: 15px;
+    right: auto;
+    text-align: left;
+  }
+  .mean-container .mean-expand {
+    width: 90%;
+    text-align: left;
+    left: 15px;
+    right: auto;
+  }
+  .mobile-nav .logo {
+    right: 15px !important;
+    left: auto !important;
+  }
+  .mobile-nav .logo img {
+    max-width: 110px;
+  }
+  .banner-content p {
+    padding-right: 0;
+    padding-left: unset;
+  }
+  .banner-img {
+    padding-right: unset;
+    padding-left: 13px;
+  }
+  .banner-img .play-btn-area {
+    right: 0;
+    left: 0;
+  }
+  .about-img {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .about-img-2 {
+    margin-right: 0;
+    margin-left: 12px;
+  }
+  .about-img-3 {
+    margin-right: 12px;
+    margin-left: 0;
+  }
+  .about-content {
+    margin-right: 0;
+    margin-left: 0;
+  }
+  .about-skill-content {
+    margin-left: unset;
+    margin-right: 0;
+  }
+  .choose-img {
+    padding-right: 13px;
+    padding-left: unset;
+  }
+  .services-scroll-area-into {
+    padding-left: 30px;
+    padding-right: 0;
+  }
+  .services-content {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .services-details-img-area .services-details-img {
+    margin-left: 0;
+    margin-right: 100px;
+  }
+  .what-did-content {
+    margin-left: unset;
+    margin-right: 0;
+  }
+  .what-did-img-area .what-did-img {
+    margin-left: 0;
+  }
+  .what-did-img-area .what-did-img .sub-img {
+    right: auto;
+    left: 0;
+  }
+  .what-did-area-two .col-lg-4 .col-lg-12:nth-child(1) .what-did-list {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .what-did-area-two .col-lg-4 .col-lg-12:nth-child(3) .what-did-list {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .what-did-area-two .col-lg-4 .col-lg-12:nth-child(2) .what-did-list2 {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .project-btn {
+    float: none;
+  }
+  .project-text::before {
+    display: none;
+  }
+  .testimonial-slider-content {
+    margin-right: 0;
+    margin-left: unset;
+  }
+}
+@media only screen and (min-width: 992px) and (max-width: 1199px) {
+  .header-left .header-left-card ul li {
+    margin-left: 13px;
+  }
+  .testimonial-shape-img .img-shape1 {
+    top: 10%;
+  }
+  .testimonial-shape-img .img-shape3 {
+    top: 10%;
+  }
+  .what-did-area-two .col-lg-4 .col-lg-12:nth-child(1) .what-did-list {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .what-did-area-two .col-lg-4 .col-lg-12:nth-child(3) .what-did-list {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .what-did-area-two .col-lg-4 .col-lg-12:nth-child(2) .what-did-list2 {
+    margin-right: 0;
+    margin-left: unset;
+  }
+  .services-card {
+    padding: 54px 150px 60px 40px;
+  }
+  .services-card i {
+    left: auto;
+    right: 30px;
+  }
+}
+@media only screen and (min-width: 1200px) and (max-width: 1349px) {
+  .project-text::before {
+    right: -40px;
+    left: auto;
+  }
+}
+@media only screen and (min-width: 1400px) {
+  .project-text::before {
+    right: -75px;
+    left: auto;
+  }
+}
+@media only screen and (min-width: 1700px) {
+  .project-text::before {
+    right: -90px;
+    left: auto;
+  }
+}/*# sourceMappingURL=rtl.css.map */
